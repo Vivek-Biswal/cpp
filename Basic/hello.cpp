@@ -2,5 +2,6 @@
 using namespace std;
 
 int main(){
-    cout<<"Hello world!";
+    int num=-1;
+    cout<<num%10;
 }
